@@ -175617,10 +175617,10 @@
       "Market Regime: рынок 24ч -1.8%, BTC доминация 58%",
       "Fear & Greed: F&G 12 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "timeout",
+    "exit_price": 0.4552,
+    "exit_time": 1796375113.5121272,
+    "pnl_pct": -27.30756946662408
   },
   {
     "time": 1796084055.3137097,
@@ -175987,6 +175987,49 @@
       "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈3645.96",
       "Market Regime: рынок 24ч -8.7%, BTC доминация 56%",
       "Fear & Greed: F&G 13 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1796375186.4684975,
+    "symbol": "BTW_USDT",
+    "binance_symbol": "BTWUSDT",
+    "base": "BTW",
+    "confidence": 69.5,
+    "entry": 2.3448,
+    "stop": 2.00696872,
+    "take": 2.57002085,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 51 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Derivatives (Funding/OI): funding avg +0.014% [Bit+0.014] (норма)",
+      "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈0.994242",
+      "Market Regime: рынок 24ч -9.9%, BTC доминация 56%",
+      "Fear & Greed: F&G 6 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1796375187.0232255,
+    "symbol": "RAINUSDT",
+    "binance_symbol": "RAINUSDT",
+    "base": "RAIN",
+    "confidence": 69.2,
+    "entry": 68.29,
+    "stop": 64.8480704,
+    "take": 69.05682598,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 62 (импульс)",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Volume Profile (POC): цена выше POC (поддержка снизу); POC≈67.3622",
+      "Market Regime: рынок 24ч -9.9%, BTC доминация 56%",
+      "Fear & Greed: F&G 6 (Extreme Fear) — выход из страха возможен"
     ],
     "status": "open",
     "exit_price": null,
