@@ -175988,10 +175988,10 @@
       "Market Regime: рынок 24ч -8.7%, BTC доминация 56%",
       "Fear & Greed: F&G 13 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "win",
+    "exit_price": 3777.42595572,
+    "exit_time": 1796425199.999,
+    "pnl_pct": 1.2877662819756457
   },
   {
     "time": 1796375186.4684975,
@@ -176097,6 +176097,116 @@
       "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈3648.78",
       "Market Regime: рынок 24ч -7.1%, BTC доминация 55%",
       "Fear & Greed: F&G 6 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1796433139.924227,
+    "symbol": "RBCUSDT",
+    "binance_symbol": "RBCUSDT",
+    "base": "RBC",
+    "confidence": 72.1,
+    "entry": 74.5,
+    "stop": 72.769036,
+    "take": 75.48331578,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 56 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Volume Profile (POC): отбой от POC (накопление); POC≈74.941",
+      "Market Regime: рынок 24ч -15.8%, BTC доминация 53%",
+      "Fear & Greed: F&G 9 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1796433140.4934347,
+    "symbol": "PAXG-USDT",
+    "binance_symbol": "PAXGUSDT",
+    "base": "PAXG",
+    "confidence": 70.1,
+    "entry": 3768.46,
+    "stop": 3587.8602314,
+    "take": 3813.77820176,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 65 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Derivatives (Funding/OI): funding avg +0.007% [Bit+0.005/HL+0.010] (норма)",
+      "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈3647.95",
+      "Hyperliquid Whales: киты в лонге: 3 поз. $1.3M vs шорт $0.1M",
+      "Market Regime: рынок 24ч -15.8%, BTC доминация 53%",
+      "Fear & Greed: F&G 9 (Extreme Fear) — выход из страха возможен",
+      "Hyperliquid Market Makers: ММ набирают лонг (инвентарь): 2 поз. $1.3M vs шорт $0.4M; 🏛 Wintermute: лонг $1.0M"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1796433141.0166411,
+    "symbol": "BTWUSDT",
+    "binance_symbol": "BTWUSDT",
+    "base": "BTW",
+    "confidence": 69.5,
+    "entry": 2.988707,
+    "stop": 2.28052366,
+    "take": 3.46082923,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 71 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Derivatives (Funding/OI): funding avg +0.015% [Bit+0.015] (норма)",
+      "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈1.42198",
+      "Market Regime: рынок 24ч -15.8%, BTC доминация 53%",
+      "Fear & Greed: F&G 9 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1796433141.5680704,
+    "symbol": "XAUT_USDT",
+    "binance_symbol": "XAUTUSDT",
+    "base": "XAUT",
+    "confidence": 69.5,
+    "entry": 3764.17,
+    "stop": 3571.1933824,
+    "take": 3808.12455227,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 65 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Derivatives (Funding/OI): funding avg +0.005% [Bit+0.005] (норма)",
+      "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈3648.76",
+      "Market Regime: рынок 24ч -15.8%, BTC доминация 53%",
+      "Fear & Greed: F&G 9 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1796433142.1145236,
+    "symbol": "RAINUSDT",
+    "binance_symbol": "RAINUSDT",
+    "base": "RAIN",
+    "confidence": 69.2,
+    "entry": 68.73,
+    "stop": 65.020352,
+    "take": 69.78235666,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 56 (импульс)",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Volume Profile (POC): цена выше POC (поддержка снизу); POC≈66.5795",
+      "Market Regime: рынок 24ч -15.8%, BTC доминация 53%",
+      "Fear & Greed: F&G 9 (Extreme Fear) — выход из страха возможен"
     ],
     "status": "open",
     "exit_price": null,
