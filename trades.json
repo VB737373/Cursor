@@ -176143,10 +176143,10 @@
       "Fear & Greed: F&G 9 (Extreme Fear) — выход из страха возможен",
       "Hyperliquid Market Makers: ММ набирают лонг (инвентарь): 2 поз. $1.3M vs шорт $0.4M; 🏛 Wintermute: лонг $1.0M"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "timeout",
+    "exit_price": 3764.88,
+    "exit_time": 1796712558.9855404,
+    "pnl_pct": -0.09499901816657008
   },
   {
     "time": 1796433141.0166411,
@@ -176187,10 +176187,10 @@
       "Market Regime: рынок 24ч -15.8%, BTC доминация 53%",
       "Fear & Greed: F&G 9 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "timeout",
+    "exit_price": 3765.71,
+    "exit_time": 1796712558.9855404,
+    "pnl_pct": 0.0409120735779724
   },
   {
     "time": 1796433142.1145236,
@@ -176954,6 +176954,139 @@
       "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈0.52033",
       "Market Regime: рынок 24ч +0.6%, BTC доминация 54%",
       "Fear & Greed: F&G 6 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "win",
+    "exit_price": 2.12207199,
+    "exit_time": 1796709599.999,
+    "pnl_pct": 44.358638775510194
+  },
+  {
+    "time": 1796712618.4842854,
+    "symbol": "QQQX-USDT",
+    "binance_symbol": "QQQXUSDT",
+    "base": "QQQX",
+    "confidence": 73.9,
+    "entry": 650.56,
+    "stop": 635.8472271,
+    "take": 660.36851527,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 56 (импульс), MACD>0",
+      "Volume Profile (POC): отбой от POC (накопление); POC≈652.542",
+      "Market Regime: рынок 24ч -1.8%, BTC доминация 54%",
+      "Fear & Greed: F&G 7 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1796712619.012144,
+    "symbol": "RICEUSDT",
+    "binance_symbol": "RICEUSDT",
+    "base": "RICE",
+    "confidence": 71.1,
+    "entry": 178.01,
+    "stop": 173.2514816,
+    "take": 179.5251303,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 53 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Volume Profile (POC): отбой от POC (накопление); POC≈178.169",
+      "Market Regime: рынок 24ч -1.8%, BTC доминация 54%",
+      "Fear & Greed: F&G 7 (Extreme Fear) — выход из страха возможен",
+      "CoinGecko (FDV/MCap): FDV/MCap 1.3x — низкий риск разблокировки (cap $0.0B)"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1796712619.544135,
+    "symbol": "MTXUSDT",
+    "binance_symbol": "MTXUSDT",
+    "base": "MTX",
+    "confidence": 71.1,
+    "entry": 1.5418,
+    "stop": 0.61151152,
+    "take": 2.16199232,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 57 (импульс), рост объёма",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈0.52033",
+      "Market Regime: рынок 24ч -1.8%, BTC доминация 54%",
+      "Fear & Greed: F&G 7 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1796712620.0811315,
+    "symbol": "PAXG_USDT",
+    "binance_symbol": "PAXGUSDT",
+    "base": "PAXG",
+    "confidence": 71.0,
+    "entry": 3765.59,
+    "stop": 3716.60378489,
+    "take": 3798.24747674,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 56 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Derivatives (Funding/OI): funding avg -0.002% [Bit+0.003/HL-0.007] (норма)",
+      "Volume Profile (POC): цена выше POC (поддержка снизу); POC≈3755.63",
+      "Hyperliquid Whales: киты в лонге: 4 поз. $1.5M vs шорт $0.1M",
+      "Market Regime: рынок 24ч -1.8%, BTC доминация 54%",
+      "Fear & Greed: F&G 7 (Extreme Fear) — выход из страха возможен",
+      "Hyperliquid Market Makers: ММ набирают лонг (инвентарь): 3 поз. $1.5M vs шорт $0.4M; 🏛 Wintermute: лонг $1.2M"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1796712620.6045067,
+    "symbol": "XAUT_USDT",
+    "binance_symbol": "XAUTUSDT",
+    "base": "XAUT",
+    "confidence": 70.5,
+    "entry": 3765.21,
+    "stop": 3629.4983412,
+    "take": 3796.77353327,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 56 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Derivatives (Funding/OI): funding avg +0.000% [Bit+0.000] (норма)",
+      "Volume Profile (POC): цена выше POC (поддержка снизу); POC≈3753.78",
+      "Market Regime: рынок 24ч -1.8%, BTC доминация 54%",
+      "Fear & Greed: F&G 7 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1796712621.1344674,
+    "symbol": "STRK_USDT",
+    "binance_symbol": "STRKUSDT",
+    "base": "STRK",
+    "confidence": 69.1,
+    "entry": 0.05938,
+    "stop": 0.04765101,
+    "take": 0.06719932,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 55 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Derivatives (Funding/OI): funding avg +0.003% [Bit-0.005/HL+0.010] (норма)",
+      "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈0.0337843",
+      "Hyperliquid Whales: киты в лонге: 2 поз. $0.3M vs шорт $0.1M",
+      "Market Regime: рынок 24ч -1.8%, BTC доминация 54%",
+      "Fear & Greed: F&G 7 (Extreme Fear) — выход из страха возможен",
+      "Hyperliquid Market Makers: ММ набирают лонг (инвентарь): 2 поз. $0.3M vs шорт $0.0M; 🏛 Wintermute: лонг $0.3M"
     ],
     "status": "open",
     "exit_price": null,
