@@ -176783,10 +176783,10 @@
       "Market Regime: рынок 24ч +3.3%, BTC доминация 54%",
       "Fear & Greed: F&G 8 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "loss",
+    "exit_price": 0.12059367,
+    "exit_time": 1796867999.999,
+    "pnl_pct": -62.897794364229874
   },
   {
     "time": 1796601331.305305,
@@ -177042,10 +177042,10 @@
       "Fear & Greed: F&G 7 (Extreme Fear) — выход из страха возможен",
       "Hyperliquid Market Makers: ММ набирают лонг (инвентарь): 3 поз. $1.5M vs шорт $0.4M; 🏛 Wintermute: лонг $1.2M"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "loss",
+    "exit_price": 3716.60378489,
+    "exit_time": 1796846399.999,
+    "pnl_pct": -1.3008908327778674
   },
   {
     "time": 1796712620.6045067,
@@ -177152,10 +177152,10 @@
       "Market Regime: рынок 24ч -2.8%, BTC доминация 54%",
       "Fear & Greed: F&G 7 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "loss",
+    "exit_price": 3.57e-06,
+    "exit_time": 1796846399.999,
+    "pnl_pct": -4.545454545454547
   },
   {
     "time": 1796757529.5872679,
@@ -177322,10 +177322,10 @@
       "Market Regime: рынок 24ч +2.7%, BTC доминация 56%",
       "Fear & Greed: F&G 5 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "win",
+    "exit_price": 20.60769792,
+    "exit_time": 1796871599.999,
+    "pnl_pct": 1.1912434508055343
   },
   {
     "time": 1796840041.529991,
@@ -177344,10 +177344,10 @@
       "Market Regime: рынок 24ч +2.7%, BTC доминация 56%",
       "Fear & Greed: F&G 5 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "win",
+    "exit_price": 3789.02129158,
+    "exit_time": 1796849999.999,
+    "pnl_pct": 0.7884622352621891
   },
   {
     "time": 1796840042.0426044,
@@ -177387,10 +177387,10 @@
       "Market Regime: рынок 24ч +2.7%, BTC доминация 56%",
       "Fear & Greed: F&G 5 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "win",
+    "exit_price": 0.13311919,
+    "exit_time": 1796875199.999,
+    "pnl_pct": 21.127561419472247
   },
   {
     "time": 1796840043.2402601,
@@ -177409,10 +177409,10 @@
       "Market Regime: рынок 24ч +2.7%, BTC доминация 56%",
       "Fear & Greed: F&G 5 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "loss",
+    "exit_price": 0.03939917,
+    "exit_time": 1796885999.999,
+    "pnl_pct": -17.26339773204537
   },
   {
     "time": 1796840043.8446493,
@@ -177453,6 +177453,92 @@
       "Liquidation Zones (оценка): перекос к шорт-ликвидациям сверху (топливо для роста)",
       "Market Regime: рынок 24ч +2.7%, BTC доминация 56%",
       "Fear & Greed: F&G 5 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1796888938.330567,
+    "symbol": "RZTOUSDT",
+    "binance_symbol": "RZTOUSDT",
+    "base": "RZTO",
+    "confidence": 75.0,
+    "entry": 20.87,
+    "stop": 19.3310324,
+    "take": 21.09872076,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 70 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Volume Profile (POC): цена выше POC (поддержка снизу); POC≈20.4188",
+      "Market Regime: рынок 24ч +0.7%, BTC доминация 55%",
+      "Fear & Greed: F&G 5 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1796888938.914382,
+    "symbol": "RAINUSDT",
+    "binance_symbol": "RAINUSDT",
+    "base": "RAIN",
+    "confidence": 75.0,
+    "entry": 67.69,
+    "stop": 64.519858,
+    "take": 68.66263423,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 63 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Volume Profile (POC): цена выше POC (поддержка снизу); POC≈65.92",
+      "Market Regime: рынок 24ч +0.7%, BTC доминация 55%",
+      "Fear & Greed: F&G 5 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1796888939.4105165,
+    "symbol": "SHIB-USDT",
+    "binance_symbol": "SHIBUSDT",
+    "base": "SHIB",
+    "confidence": 71.4,
+    "entry": 3.33e-06,
+    "stop": 3.22e-06,
+    "take": 3.39e-06,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 55 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Derivatives (Funding/OI): funding avg +0.010% [Bit+0.010] (норма)",
+      "Volume Profile (POC): цена выше POC (поддержка снизу); POC≈3.29779e-06",
+      "Market Regime: рынок 24ч +0.7%, BTC доминация 55%",
+      "Fear & Greed: F&G 5 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1796888939.9164743,
+    "symbol": "RICEUSDT",
+    "binance_symbol": "RICEUSDT",
+    "base": "RICE",
+    "confidence": 69.0,
+    "entry": 183.83,
+    "stop": 174.1254518,
+    "take": 185.62098574,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 59 (импульс)",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈178.232",
+      "Market Regime: рынок 24ч +0.7%, BTC доминация 55%",
+      "Fear & Greed: F&G 5 (Extreme Fear) — выход из страха возможен",
+      "CoinGecko (FDV/MCap): FDV/MCap 1.3x — низкий риск разблокировки (cap $0.0B)"
     ],
     "status": "open",
     "exit_price": null,
