@@ -177627,10 +177627,10 @@
       "Market Regime: рынок 24ч -7.0%, BTC доминация 54%",
       "Fear & Greed: F&G 5 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "win",
+    "exit_price": 21.18956393,
+    "exit_time": 1797011999.999,
+    "pnl_pct": 1.1435032458233854
   },
   {
     "time": 1797008003.0114603,
@@ -177670,6 +177670,93 @@
       "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈0.0375715",
       "Market Regime: рынок 24ч -4.3%, BTC доминация 54%",
       "Fear & Greed: F&G 5 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "win",
+    "exit_price": 0.06059606,
+    "exit_time": 1797026399.999,
+    "pnl_pct": 11.002124931306101
+  },
+  {
+    "time": 1797064506.966901,
+    "symbol": "EDEN-USDT",
+    "binance_symbol": "EDENUSDT",
+    "base": "EDEN",
+    "confidence": 73.9,
+    "entry": 0.1164,
+    "stop": 0.08537321,
+    "take": 0.13708452,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 66 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Volume Profile (POC): цена выше POC (поддержка снизу); POC≈0.105117",
+      "Market Regime: рынок 24ч -0.8%, BTC доминация 54%",
+      "Fear & Greed: F&G 7 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1797064508.0094616,
+    "symbol": "PEPE-USDT",
+    "binance_symbol": "PEPEUSDT",
+    "base": "PEPE",
+    "confidence": 69.7,
+    "entry": 3.64e-06,
+    "stop": 3.5e-06,
+    "take": 3.74e-06,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 53 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Derivatives (Funding/OI): funding avg -0.001% [Bit-0.001] (норма)",
+      "Volume Profile (POC): отбой от POC (накопление); POC≈3.67186e-06",
+      "Market Regime: рынок 24ч -0.8%, BTC доминация 54%",
+      "Fear & Greed: F&G 7 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1797064508.5175188,
+    "symbol": "RZTOUSDT",
+    "binance_symbol": "RZTOUSDT",
+    "base": "RZTO",
+    "confidence": 69.5,
+    "entry": 21.05,
+    "stop": 19.2030176,
+    "take": 21.27008325,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 56 (импульс)",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈20.4061",
+      "Market Regime: рынок 24ч -0.8%, BTC доминация 54%",
+      "Fear & Greed: F&G 7 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1797064509.0304458,
+    "symbol": "ELSA-USDT",
+    "binance_symbol": "ELSAUSDT",
+    "base": "ELSA",
+    "confidence": 69.2,
+    "entry": 0.114,
+    "stop": 0.10250117,
+    "take": 0.11901344,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 58 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Derivatives (Funding/OI): funding avg +0.005% [Bit+0.005] (норма)",
+      "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈0.105335",
+      "Liquidation Zones (оценка): перекос к шорт-ликвидациям сверху (топливо для роста)",
+      "Market Regime: рынок 24ч -0.8%, BTC доминация 54%",
+      "Fear & Greed: F&G 7 (Extreme Fear) — выход из страха возможен"
     ],
     "status": "open",
     "exit_price": null,
