@@ -178129,10 +178129,10 @@
       "Market Regime: рынок 24ч -6.6%, BTC доминация 53%",
       "Fear & Greed: F&G 6 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "win",
+    "exit_price": 0.49390934,
+    "exit_time": 1797584399.999,
+    "pnl_pct": 8.647017157941042
   },
   {
     "time": 1797446351.6450636,
@@ -178459,10 +178459,10 @@
       "Market Regime: рынок 24ч +3.7%, BTC доминация 53%",
       "Fear & Greed: F&G 8 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "loss",
+    "exit_price": 0.06564553,
+    "exit_time": 1797584399.999,
+    "pnl_pct": -13.30489963021659
   },
   {
     "time": 1797533622.824991,
@@ -179012,6 +179012,68 @@
       "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈0.057144",
       "Liquidation Zones (оценка): перекос к шорт-ликвидациям сверху (топливо для роста)",
       "Market Regime: рынок 24ч -3.0%, BTC доминация 53%",
+      "Fear & Greed: F&G 10 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "win",
+    "exit_price": 0.06715214,
+    "exit_time": 1797605999.999,
+    "pnl_pct": 8.292436703757453
+  },
+  {
+    "time": 1797604852.269836,
+    "symbol": "STRN-USDT",
+    "binance_symbol": "STRNUSDT",
+    "base": "STRN",
+    "confidence": 73.6,
+    "entry": 0.06397,
+    "stop": 0.05611792,
+    "take": 0.06920472,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 60 (импульс), MACD>0",
+      "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈0.0568919",
+      "Market Regime: рынок 24ч -4.5%, BTC доминация 53%",
+      "Fear & Greed: F&G 10 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1797604852.8127456,
+    "symbol": "JELLYJELLY-USDT",
+    "binance_symbol": "JELLYJELLYUSDT",
+    "base": "JELLYJELLY",
+    "confidence": 73.2,
+    "entry": 0.06961,
+    "stop": 0.0609507,
+    "take": 0.07538287,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 55 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Volume Profile (POC): цена выше POC (поддержка снизу); POC≈0.0673898",
+      "Market Regime: рынок 24ч -4.5%, BTC доминация 53%",
+      "Fear & Greed: F&G 10 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1797604853.3464189,
+    "symbol": "METAX-USDT",
+    "binance_symbol": "METAXUSDT",
+    "base": "METAX",
+    "confidence": 73.2,
+    "entry": 697.53,
+    "stop": 648.12405812,
+    "take": 730.46729458,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 57 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Volume Profile (POC): цена выше POC (поддержка снизу); POC≈694.818",
+      "Market Regime: рынок 24ч -4.5%, BTC доминация 53%",
       "Fear & Greed: F&G 10 (Extreme Fear) — выход из страха возможен"
     ],
     "status": "open",
