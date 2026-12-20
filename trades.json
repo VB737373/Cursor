@@ -178302,10 +178302,10 @@
       "Market Regime: рынок 24ч -2.1%, BTC доминация 53%",
       "Fear & Greed: F&G 8 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "timeout",
+    "exit_price": 0.99959,
+    "exit_time": 1797764623.9471695,
+    "pnl_pct": -0.03100310031003425
   },
   {
     "time": 1797490369.018699,
@@ -178907,10 +178907,10 @@
       "Market Regime: рынок 24ч -0.6%, BTC доминация 53%",
       "Fear & Greed: F&G 8 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "loss",
+    "exit_price": 0.00050392,
+    "exit_time": 1797760799.999,
+    "pnl_pct": -14.473862864901557
   },
   {
     "time": 1797559007.6063669,
@@ -180294,6 +180294,28 @@
       "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
       "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈63.9487",
       "Market Regime: рынок 24ч -3.8%, BTC доминация 53%",
+      "Fear & Greed: F&G 13 (Extreme Fear) — выход из страха возможен",
+      "CoinGecko (FDV/MCap): FDV/MCap 1.3x — низкий риск разблокировки (cap $0.0B)"
+    ],
+    "status": "loss",
+    "exit_price": 69.53489109,
+    "exit_time": 1797746399.999,
+    "pnl_pct": -3.192500013922148
+  },
+  {
+    "time": 1797764691.1711872,
+    "symbol": "RONUSDT",
+    "binance_symbol": "RONUSDT",
+    "base": "RON",
+    "confidence": 70.9,
+    "entry": 71.828,
+    "stop": 69.53489109,
+    "take": 73.35673927,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 70 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈63.9487",
+      "Market Regime: рынок 24ч -5.6%, BTC доминация 54%",
       "Fear & Greed: F&G 13 (Extreme Fear) — выход из страха возможен",
       "CoinGecko (FDV/MCap): FDV/MCap 1.3x — низкий риск разблокировки (cap $0.0B)"
     ],
