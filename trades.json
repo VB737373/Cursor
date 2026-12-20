@@ -178503,10 +178503,10 @@
       "Market Regime: рынок 24ч +3.7%, BTC доминация 53%",
       "Fear & Greed: F&G 8 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "timeout",
+    "exit_price": 0.10626,
+    "exit_time": 1797797613.833413,
+    "pnl_pct": -7.414829659318641
   },
   {
     "time": 1797533624.1164374,
@@ -178598,10 +178598,10 @@
       "Market Regime: рынок 24ч +3.7%, BTC доминация 53%",
       "Fear & Greed: F&G 8 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "timeout",
+    "exit_price": 3641.3,
+    "exit_time": 1797797613.833413,
+    "pnl_pct": -1.3884638612131925
   },
   {
     "time": 1797547217.4735594,
@@ -180339,10 +180339,10 @@
       "Market Regime: рынок 24ч -5.8%, BTC доминация 54%",
       "Fear & Greed: F&G 13 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "win",
+    "exit_price": 0.02785895,
+    "exit_time": 1797785999.999,
+    "pnl_pct": 7.855013550135507
   },
   {
     "time": 1797783425.2220325,
@@ -180360,6 +180360,49 @@
       "Market Regime: рынок 24ч -5.8%, BTC доминация 54%",
       "Fear & Greed: F&G 13 (Extreme Fear) — выход из страха возможен",
       "CoinGecko (FDV/MCap): FDV/MCap 1.3x — низкий риск разблокировки (cap $0.0B)"
+    ],
+    "status": "loss",
+    "exit_price": 69.53489109,
+    "exit_time": 1797785999.999,
+    "pnl_pct": -3.192500013922148
+  },
+  {
+    "time": 1797797679.5038295,
+    "symbol": "RONUSDT",
+    "binance_symbol": "RONUSDT",
+    "base": "RON",
+    "confidence": 70.9,
+    "entry": 71.828,
+    "stop": 69.53489109,
+    "take": 73.35673927,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 70 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈63.9487",
+      "Market Regime: рынок 24ч -4.5%, BTC доминация 54%",
+      "Fear & Greed: F&G 13 (Extreme Fear) — выход из страха возможен",
+      "CoinGecko (FDV/MCap): FDV/MCap 1.3x — низкий риск разблокировки (cap $0.0B)"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1797797680.049406,
+    "symbol": "9BIT-USDT",
+    "binance_symbol": "9BITUSDT",
+    "base": "9BIT",
+    "confidence": 69.2,
+    "entry": 0.041507,
+    "stop": 0.04122495,
+    "take": 0.04154622,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 72 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд смешанный",
+      "Volume Profile (POC): цена выше POC (поддержка снизу); POC≈0.0413701",
+      "Market Regime: рынок 24ч -4.5%, BTC доминация 54%",
+      "Fear & Greed: F&G 13 (Extreme Fear) — выход из страха возможен"
     ],
     "status": "open",
     "exit_price": null,
