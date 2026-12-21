@@ -178972,10 +178972,10 @@
       "Market Regime: рынок 24ч -3.0%, BTC доминация 53%",
       "Fear & Greed: F&G 10 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "timeout",
+    "exit_price": 0.99977,
+    "exit_time": 1797852845.1830873,
+    "pnl_pct": -0.04299140171964911
   },
   {
     "time": 1797580007.3560405,
@@ -178993,10 +178993,10 @@
       "Market Regime: рынок 24ч -3.0%, BTC доминация 53%",
       "Fear & Greed: F&G 10 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "timeout",
+    "exit_price": 0.7316,
+    "exit_time": 1797852845.1830873,
+    "pnl_pct": -4.41599163835902
   },
   {
     "time": 1797580007.8853848,
@@ -179250,10 +179250,10 @@
       "Market Regime: рынок 24ч -3.4%, BTC доминация 53%",
       "Fear & Greed: F&G 10 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "loss",
+    "exit_price": 0.45942952,
+    "exit_time": 1797839999.999,
+    "pnl_pct": -13.10203896349536
   },
   {
     "time": 1797622184.9727802,
@@ -179825,10 +179825,10 @@
       "Market Regime: рынок 24ч +1.5%, BTC доминация 53%",
       "Fear & Greed: F&G 12 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "loss",
+    "exit_price": 0.09973071,
+    "exit_time": 1797832799.999,
+    "pnl_pct": -7.767770276519008
   },
   {
     "time": 1797666004.2014067,
@@ -180486,6 +180486,27 @@
       "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈0.023769",
       "Liquidation Zones (оценка): перекос к шорт-ликвидациям сверху (топливо для роста)",
       "Market Regime: рынок 24ч -6.3%, BTC доминация 54%",
+      "Fear & Greed: F&G 14 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1797852909.4853013,
+    "symbol": "USD1_USDT",
+    "binance_symbol": "USD1USDT",
+    "base": "USD1",
+    "confidence": 73.2,
+    "entry": 0.9997,
+    "stop": 0.99631805,
+    "take": 1.00016416,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 51 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Volume Profile (POC): цена выше POC (поддержка снизу); POC≈0.999602",
+      "Market Regime: рынок 24ч -5.4%, BTC доминация 54%",
       "Fear & Greed: F&G 14 (Extreme Fear) — выход из страха возможен"
     ],
     "status": "open",
