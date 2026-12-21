@@ -178841,10 +178841,10 @@
       "Market Regime: рынок 24ч -0.6%, BTC доминация 53%",
       "Fear & Greed: F&G 8 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "timeout",
+    "exit_price": 0.7382,
+    "exit_time": 1797825393.721735,
+    "pnl_pct": -2.6506659633390486
   },
   {
     "time": 1797559006.0479043,
@@ -179781,10 +179781,10 @@
       "Market Regime: рынок 24ч +1.5%, BTC доминация 53%",
       "Fear & Greed: F&G 12 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "win",
+    "exit_price": 720.20990713,
+    "exit_time": 1797818399.999,
+    "pnl_pct": 2.8988894630815056
   },
   {
     "time": 1797666002.999305,
@@ -180424,10 +180424,10 @@
       "Market Regime: рынок 24ч -6.0%, BTC доминация 54%",
       "Fear & Greed: F&G 13 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "win",
+    "exit_price": 0.02816333,
+    "exit_time": 1797814799.999,
+    "pnl_pct": 9.970050761421318
   },
   {
     "time": 1797810365.26102,
@@ -180466,6 +180466,27 @@
       "Volume Profile (POC): цена выше POC (поддержка снизу); POC≈0.999498",
       "Market Regime: рынок 24ч -6.0%, BTC доминация 54%",
       "Fear & Greed: F&G 13 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1797825457.1536021,
+    "symbol": "GEN-USDT",
+    "binance_symbol": "GENUSDT",
+    "base": "GEN",
+    "confidence": 70.9,
+    "entry": 0.02898,
+    "stop": 0.0243352,
+    "take": 0.03207654,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 69 (импульс), MACD>0",
+      "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈0.023769",
+      "Liquidation Zones (оценка): перекос к шорт-ликвидациям сверху (топливо для роста)",
+      "Market Regime: рынок 24ч -6.3%, BTC доминация 54%",
+      "Fear & Greed: F&G 14 (Extreme Fear) — выход из страха возможен"
     ],
     "status": "open",
     "exit_price": null,
