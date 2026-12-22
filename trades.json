@@ -180074,10 +180074,10 @@
       "Market Regime: рынок 24ч +2.1%, BTC доминация 54%",
       "Fear & Greed: F&G 12 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "win",
+    "exit_price": 0.60433499,
+    "exit_time": 1797775199.999,
+    "pnl_pct": 1.9114654300168712
   },
   {
     "time": 1797703573.2594962,
@@ -180530,10 +180530,10 @@
       "Market Regime: рынок 24ч -5.4%, BTC доминация 53%",
       "Fear & Greed: F&G 14 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "win",
+    "exit_price": 179.56041498,
+    "exit_time": 1797947999.999,
+    "pnl_pct": 1.0469414631401248
   },
   {
     "time": 1797886097.2813535,
@@ -180698,10 +180698,10 @@
       "Market Regime: рынок 24ч -2.8%, BTC доминация 53%",
       "Fear & Greed: F&G 12 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "win",
+    "exit_price": 20.75459843,
+    "exit_time": 1797955199.999,
+    "pnl_pct": 0.9956127980535316
   },
   {
     "time": 1797906785.472668,
@@ -180761,6 +180761,78 @@
       "Derivatives (Funding/OI): funding avg +0.005% [Bit+0.005] (норма)",
       "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈0.0498445",
       "Market Regime: рынок 24ч -3.3%, BTC доминация 54%",
+      "Fear & Greed: F&G 12 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "win",
+    "exit_price": 0.11452292,
+    "exit_time": 1797955199.999,
+    "pnl_pct": 22.56305650684932
+  },
+  {
+    "time": 1797960295.3865383,
+    "symbol": "SKYAI_USDT",
+    "binance_symbol": "SKYAIUSDT",
+    "base": "SKYAI",
+    "confidence": 74.6,
+    "entry": 0.11158,
+    "stop": 0.08382136,
+    "take": 0.13008576,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 67 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Derivatives (Funding/OI): funding avg +0.002% [Bin+0.005/Bit-0.001] (норма), OI +21.0% + цена вверх (приток денег), L/S 0.5 (перевес шортов)",
+      "Order Flow (стакан/дельта): стакан: перевес покупок +70%, CVD растёт (покупатели давят)",
+      "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈0.0514435",
+      "Market Regime: рынок 24ч -3.4%, BTC доминация 53%",
+      "Fear & Greed: F&G 12 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1797960295.9830613,
+    "symbol": "MEMEUSDT",
+    "binance_symbol": "MEMEUSDT",
+    "base": "MEME",
+    "confidence": 71.3,
+    "entry": 0.000369,
+    "stop": 0.0003159,
+    "take": 0.0004044,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 58 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Derivatives (Funding/OI): funding avg -1.263% [Bin-0.839/Byb-1.000/Bit-0.828/HL-2.383] (шорты платят лонгам), funding расходится между биржами (1.555%), OI +25.9% + цена вверх (приток денег), L/S 0.7 (перевес шортов)",
+      "Order Flow (стакан/дельта): стакан: перевес покупок +26%, CVD растёт (покупатели давят)",
+      "Volume Profile (POC): цена выше POC (поддержка снизу); POC≈0.00035276",
+      "Liquidation Zones (оценка): перекос к лонг-ликвидациям снизу (риск каскада)",
+      "News: новостей: 1, тон +0.00",
+      "Market Regime: рынок 24ч -3.4%, BTC доминация 53%",
+      "Fear & Greed: F&G 12 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1797960296.625967,
+    "symbol": "INITUSDT",
+    "binance_symbol": "INITUSDT",
+    "base": "INIT",
+    "confidence": 69.6,
+    "entry": 0.26456,
+    "stop": 0.19406264,
+    "take": 0.31155824,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 54 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд смешанный",
+      "Derivatives (Funding/OI): funding avg -1.081% [Bin+0.005/Byb-0.400/Bit+0.070/HL-4.000] (шорты платят лонгам), funding расходится между биржами (4.070%), рост на закрытии шортов, L/S 0.7 (перевес шортов)",
+      "Order Flow (стакан/дельта): стакан сбалансирован, CVD растёт (покупатели давят)",
+      "Volume Profile (POC): цена выше POC (поддержка снизу); POC≈0.160029",
+      "Hyperliquid Whales: киты в лонге: 1 поз. $0.1M vs шорт $0.0M",
+      "Market Regime: рынок 24ч -3.4%, BTC доминация 53%",
       "Fear & Greed: F&G 12 (Extreme Fear) — выход из страха возможен"
     ],
     "status": "open",
