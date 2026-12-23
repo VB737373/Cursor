@@ -180741,10 +180741,10 @@
       "Fear & Greed: F&G 12 (Extreme Fear) — выход из страха возможен",
       "CoinGecko (FDV/MCap): FDV/MCap 1.3x — низкий риск разблокировки (cap $0.0B)"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "win",
+    "exit_price": 180.24651158,
+    "exit_time": 1798019999.999,
+    "pnl_pct": 1.136403289844302
   },
   {
     "time": 1797933053.0761633,
@@ -180898,10 +180898,10 @@
       "Market Regime: рынок 24ч +2.5%, BTC доминация 54%",
       "Fear & Greed: F&G 12 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "win",
+    "exit_price": 180.18595069,
+    "exit_time": 1798019999.999,
+    "pnl_pct": 1.2280621853932576
   },
   {
     "time": 1797977854.2547562,
@@ -181010,10 +181010,10 @@
       "Market Regime: рынок 24ч -0.2%, BTC доминация 54%",
       "Fear & Greed: F&G 10 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "loss",
+    "exit_price": 0.03046609,
+    "exit_time": 1798016399.999,
+    "pnl_pct": -22.141349348326088
   },
   {
     "time": 1797993804.5429897,
@@ -181030,6 +181030,98 @@
       "Volume Profile (POC): цена выше POC (поддержка снизу); POC≈0.321572",
       "Market Regime: рынок 24ч -0.2%, BTC доминация 54%",
       "Fear & Greed: F&G 10 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1798018435.434101,
+    "symbol": "SHIB-USDT",
+    "binance_symbol": "SHIBUSDT",
+    "base": "SHIB",
+    "confidence": 71.4,
+    "entry": 3.22e-06,
+    "stop": 3.1e-06,
+    "take": 3.28e-06,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 60 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Derivatives (Funding/OI): funding avg +0.010% [Bit+0.010] (норма)",
+      "Volume Profile (POC): цена выше POC (поддержка снизу); POC≈3.18349e-06",
+      "Market Regime: рынок 24ч +1.3%, BTC доминация 54%",
+      "Fear & Greed: F&G 10 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1798018436.823334,
+    "symbol": "RICEUSDT",
+    "binance_symbol": "RICEUSDT",
+    "base": "RICE",
+    "confidence": 71.1,
+    "entry": 180.3956,
+    "stop": 174.5747,
+    "take": 182.5666016,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 61 (импульс)",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Volume Profile (POC): цена выше POC (поддержка снизу); POC≈177.208",
+      "Market Regime: рынок 24ч +1.3%, BTC доминация 54%",
+      "Fear & Greed: F&G 10 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1798018437.499166,
+    "symbol": "TRUMP-USDT",
+    "binance_symbol": "TRUMPUSDT",
+    "base": "TRUMP",
+    "confidence": 69.5,
+    "entry": 0.766,
+    "stop": 0.7180394,
+    "take": 0.78517507,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 68 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд смешанный",
+      "Derivatives (Funding/OI): funding avg -0.010% [Bit-0.006/HL-0.015] (норма)",
+      "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈0.75094",
+      "Hyperliquid Whales: киты в лонге: 2 поз. $0.5M vs шорт $0.0M",
+      "Market Regime: рынок 24ч +1.3%, BTC доминация 54%",
+      "Fear & Greed: F&G 10 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1798018438.1812325,
+    "symbol": "TRX_USDT",
+    "binance_symbol": "TRXUSDT",
+    "base": "TRX",
+    "confidence": 69.2,
+    "entry": 0.2841,
+    "stop": 0.27747906,
+    "take": 0.28603083,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 67 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Derivatives (Funding/OI): funding avg +0.010% [Bit+0.010/HL+0.010] (норма)",
+      "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈0.279967",
+      "Hyperliquid Whales: киты в лонге: 1 поз. $0.8M vs шорт $0.1M",
+      "News: новостей: 3, тон +0.00",
+      "Market Regime: рынок 24ч +1.3%, BTC доминация 54%",
+      "Fear & Greed: F&G 10 (Extreme Fear) — выход из страха возможен",
+      "Hyperliquid Market Makers: ММ набирают лонг (инвентарь): 1 поз. $0.8M vs шорт $0.0M; 🏛 Wintermute: лонг $0.8M",
+      "DefiLlama: TVL Tron +3.9% за 7д"
     ],
     "status": "open",
     "exit_price": null,

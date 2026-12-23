@@ -1,11 +1,11 @@
 {
-  "time": 1797993746.213999,
+  "time": 1798018389.5388062,
   "max_symbols": 200,
   "threshold": 69.0,
   "cooldown_min": 15,
   "symbols_scanned": 55,
-  "signals_found": 2,
-  "signals_sent": 2,
-  "duration_sec": 60.2,
+  "signals_found": 4,
+  "signals_sent": 4,
+  "duration_sec": 49.2,
   "error": null
 }
