@@ -181777,10 +181777,10 @@
       "Market Regime: рынок 24ч +0.8%, BTC доминация 55%",
       "Fear & Greed: F&G 15 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "loss",
+    "exit_price": 7.54598194,
+    "exit_time": 1798441199.999,
+    "pnl_pct": -5.12852889777342
   },
   {
     "time": 1798164614.2748983,
@@ -181826,10 +181826,10 @@
       "Fear & Greed: F&G 15 (Extreme Fear) — выход из страха возможен",
       "Hyperliquid Market Makers: ММ набирают лонг (инвентарь): 3 поз. $21.5M vs шорт $3.7M"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "timeout",
+    "exit_price": 67.772,
+    "exit_time": 1798447340.7644057,
+    "pnl_pct": -3.554859826383934
   },
   {
     "time": 1798164615.6814578,
@@ -181871,10 +181871,10 @@
       "Market Regime: рынок 24ч +0.8%, BTC доминация 55%",
       "Fear & Greed: F&G 15 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "timeout",
+    "exit_price": 0.11057,
+    "exit_time": 1798447340.7644057,
+    "pnl_pct": -8.3167495854063
   },
   {
     "time": 1798190434.7039418,
@@ -181937,10 +181937,10 @@
       "Market Regime: рынок 24ч -0.1%, BTC доминация 55%",
       "Fear & Greed: F&G 15 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "loss",
+    "exit_price": 7.54598194,
+    "exit_time": 1798441199.999,
+    "pnl_pct": -5.223854356372224
   },
   {
     "time": 1798190436.1694624,
@@ -182360,10 +182360,10 @@
       "Fear & Greed: F&G 15 (Extreme Fear) — выход из страха возможен",
       "Hyperliquid Market Makers: ММ набирают лонг (инвентарь): 2 поз. $0.1M vs шорт $0.1M"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "loss",
+    "exit_price": 7.54598194,
+    "exit_time": 1798441199.999,
+    "pnl_pct": -4.9061542726803005
   },
   {
     "time": 1798250531.4405568,
@@ -182449,10 +182449,10 @@
       "Hyperliquid Market Makers: 🏛 Wintermute: лонг $0.4M",
       "DefiLlama: TVL Sui +12.0% за 7д"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "loss",
+    "exit_price": 0.55772978,
+    "exit_time": 1798426799.999,
+    "pnl_pct": -5.2285845369583805
   },
   {
     "time": 1798275295.8248827,
@@ -182602,10 +182602,10 @@
       "Market Regime: рынок 24ч -4.5%, BTC доминация 55%",
       "Fear & Greed: F&G 15 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "loss",
+    "exit_price": 0.0913561,
+    "exit_time": 1798430399.999,
+    "pnl_pct": -17.294857867101218
   },
   {
     "time": 1798299106.805105,
@@ -182909,10 +182909,10 @@
       "Fear & Greed: F&G 16 (Extreme Fear) — выход из страха возможен",
       "Hyperliquid Market Makers: ММ набирают лонг (инвентарь): 3 поз. $7.4M vs шорт $0.6M"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "loss",
+    "exit_price": 0.78179675,
+    "exit_time": 1798426799.999,
+    "pnl_pct": -3.0509982638888844
   },
   {
     "time": 1798364951.886082,
@@ -183132,6 +183132,27 @@
       "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
       "Volume Profile (POC): цена выше POC (поддержка снизу); POC≈20.9277",
       "Market Regime: рынок 24ч -3.0%, BTC доминация 55%",
+      "Fear & Greed: F&G 13 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "loss",
+    "exit_price": 20.1880536,
+    "exit_time": 1798423199.999,
+    "pnl_pct": -4.503057710501422
+  },
+  {
+    "time": 1798447394.290329,
+    "symbol": "USD1_USDT",
+    "binance_symbol": "USD1USDT",
+    "base": "USD1",
+    "confidence": 69.2,
+    "entry": 0.9998,
+    "stop": 0.99640978,
+    "take": 1.00029673,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 55 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд смешанный",
+      "Volume Profile (POC): цена выше POC (поддержка снизу); POC≈0.99972",
+      "Market Regime: рынок 24ч -5.4%, BTC доминация 55%",
       "Fear & Greed: F&G 13 (Extreme Fear) — выход из страха возможен"
     ],
     "status": "open",
