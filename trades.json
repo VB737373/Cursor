@@ -183390,10 +183390,10 @@
       "Market Regime: рынок 24ч -3.6%, BTC доминация 54%",
       "Fear & Greed: F&G 12 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "loss",
+    "exit_price": 0.06710679,
+    "exit_time": 1798577999.999,
+    "pnl_pct": -17.58555007000221
   },
   {
     "time": 1798568022.6188385,
@@ -183436,6 +183436,28 @@
       "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈0.0861485",
       "Market Regime: рынок 24ч -3.6%, BTC доминация 54%",
       "Fear & Greed: F&G 12 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1798588310.2913966,
+    "symbol": "RICEUSDT",
+    "binance_symbol": "RICEUSDT",
+    "base": "RICE",
+    "confidence": 70.9,
+    "entry": 183.51,
+    "stop": 172.349396,
+    "take": 184.94183855,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 62 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈173.488",
+      "Market Regime: рынок 24ч -3.8%, BTC доминация 54%",
+      "Fear & Greed: F&G 12 (Extreme Fear) — выход из страха возможен",
+      "CoinGecko (FDV/MCap): FDV/MCap 1.3x — низкий риск разблокировки (cap $0.0B)"
     ],
     "status": "open",
     "exit_price": null,
