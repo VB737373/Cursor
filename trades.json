@@ -182580,10 +182580,10 @@
       "Fear & Greed: F&G 15 (Extreme Fear) — выход из страха возможен",
       "Hyperliquid Market Makers: ММ набирают лонг (инвентарь): 3 поз. $21.4M vs шорт $2.4M"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "loss",
+    "exit_price": 64.2967294,
+    "exit_time": 1798567199.999,
+    "pnl_pct": -8.068731198169852
   },
   {
     "time": 1798299106.122957,
@@ -182668,10 +182668,10 @@
       "Fear & Greed: F&G 15 (Extreme Fear) — выход из страха возможен",
       "Hyperliquid Market Makers: ММ набирают лонг (инвентарь): 3 поз. $21.5M vs шорт $2.4M"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "loss",
+    "exit_price": 64.2967294,
+    "exit_time": 1798567199.999,
+    "pnl_pct": -8.160649335809172
   },
   {
     "time": 1798314956.643285,
@@ -183070,10 +183070,10 @@
       "Fear & Greed: F&G 16 (Extreme Fear) — выход из страха возможен",
       "Hyperliquid Market Makers: ММ набирают лонг (инвентарь): 2 поз. $21.4M vs шорт $4.1M"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "loss",
+    "exit_price": 64.8991168,
+    "exit_time": 1798567199.999,
+    "pnl_pct": -7.458838157707107
   },
   {
     "time": 1798406105.645553,
@@ -183240,10 +183240,10 @@
       "Market Regime: рынок 24ч -4.1%, BTC доминация 54%",
       "Fear & Greed: F&G 13 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "win",
+    "exit_price": 21.27409404,
+    "exit_time": 1798549199.999,
+    "pnl_pct": 0.6343142857142895
   },
   {
     "time": 1798512378.5031884,
@@ -183305,10 +183305,10 @@
       "Market Regime: рынок 24ч -1.0%, BTC доминация 54%",
       "Fear & Greed: F&G 12 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "win",
+    "exit_price": 4.77268098,
+    "exit_time": 1798559999.999,
+    "pnl_pct": 4.023037422898363
   },
   {
     "time": 1798512380.3671322,
@@ -183326,10 +183326,10 @@
       "Market Regime: рынок 24ч -1.0%, BTC доминация 54%",
       "Fear & Greed: F&G 12 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "win",
+    "exit_price": 21.24820872,
+    "exit_time": 1798549199.999,
+    "pnl_pct": 0.6070488636363633
   },
   {
     "time": 1798539945.3772008,
@@ -183367,6 +183367,74 @@
       "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
       "Volume Profile (POC): цена выше POC (поддержка снизу); POC≈20.9277",
       "Market Regime: рынок 24ч -2.2%, BTC доминация 55%",
+      "Fear & Greed: F&G 12 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "win",
+    "exit_price": 21.27333669,
+    "exit_time": 1798549199.999,
+    "pnl_pct": 0.5831521985815704
+  },
+  {
+    "time": 1798568021.9464614,
+    "symbol": "9BIT-USDT",
+    "binance_symbol": "9BITUSDT",
+    "base": "9BIT",
+    "confidence": 72.6,
+    "entry": 0.081426,
+    "stop": 0.06710679,
+    "take": 0.09097214,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 52 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈0.0418074",
+      "Market Regime: рынок 24ч -3.6%, BTC доминация 54%",
+      "Fear & Greed: F&G 12 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1798568022.6188385,
+    "symbol": "TRX_USDT",
+    "binance_symbol": "TRXUSDT",
+    "base": "TRX",
+    "confidence": 70.1,
+    "entry": 0.2865,
+    "stop": 0.28096856,
+    "take": 0.28786505,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 57 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Derivatives (Funding/OI): funding avg +0.010% [Bit+0.010/HL+0.010] (норма)",
+      "Volume Profile (POC): цена выше POC (поддержка снизу); POC≈0.286065",
+      "Hyperliquid Whales: киты в лонге: 1 поз. $1.1M vs шорт $0.1M",
+      "Market Regime: рынок 24ч -3.6%, BTC доминация 54%",
+      "Fear & Greed: F&G 12 (Extreme Fear) — выход из страха возможен",
+      "Hyperliquid Market Makers: ММ набирают лонг (инвентарь): 1 поз. $1.1M vs шорт $0.0M; 🏛 Wintermute: лонг $1.1M",
+      "DefiLlama: TVL Tron +1.2% за 7д"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1798568023.3189902,
+    "symbol": "ELSA-USDT",
+    "binance_symbol": "ELSAUSDT",
+    "base": "ELSA",
+    "confidence": 69.5,
+    "entry": 0.09762,
+    "stop": 0.08521259,
+    "take": 0.1008226,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 69 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Derivatives (Funding/OI): funding avg +0.005% [Bit+0.005] (норма)",
+      "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈0.0861485",
+      "Market Regime: рынок 24ч -3.6%, BTC доминация 54%",
       "Fear & Greed: F&G 12 (Extreme Fear) — выход из страха возможен"
     ],
     "status": "open",
