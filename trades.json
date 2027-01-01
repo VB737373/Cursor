@@ -183437,10 +183437,10 @@
       "Market Regime: рынок 24ч -3.6%, BTC доминация 54%",
       "Fear & Greed: F&G 12 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "timeout",
+    "exit_price": 0.08673,
+    "exit_time": 1798831583.0432978,
+    "pnl_pct": -11.155500921942222
   },
   {
     "time": 1798588310.2913966,
@@ -183719,10 +183719,10 @@
       "Hyperliquid Market Makers: ММ набирают лонг (инвентарь): 1 поз. $1.0M vs шорт $0.0M; 🏛 Wintermute: лонг $1.0M",
       "DefiLlama: TVL Tron +0.4% за 7д"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "win",
+    "exit_price": 0.28834003,
+    "exit_time": 1798815599.999,
+    "pnl_pct": 0.4669094076655218
   },
   {
     "time": 1798679623.572542,
@@ -184138,6 +184138,30 @@
       "Hyperliquid Whales: киты в лонге: 2 поз. $0.3M vs шорт $0.0M",
       "Market Regime: рынок 24ч -6.0%, BTC доминация 55%",
       "Fear & Greed: F&G 19 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1798831644.1873143,
+    "symbol": "HYPE_USDT",
+    "binance_symbol": "HYPEUSDT",
+    "base": "HYPE",
+    "confidence": 70.3,
+    "entry": 72.9,
+    "stop": 67.0869336,
+    "take": 74.40129123,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 66 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Derivatives (Funding/OI): funding avg -0.015% [Bit+0.003/HL-0.032] (норма)",
+      "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈69.2515",
+      "Hyperliquid Whales: киты в лонге: 5 поз. $124.6M vs шорт $8.5M",
+      "Market Regime: рынок 24ч -2.4%, BTC доминация 54%",
+      "Fear & Greed: F&G 19 (Extreme Fear) — выход из страха возможен",
+      "Hyperliquid Market Makers: ММ набирают лонг (инвентарь): 6 поз. $28.0M vs шорт $1.5M"
     ],
     "status": "open",
     "exit_price": null,
