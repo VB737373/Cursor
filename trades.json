@@ -184094,10 +184094,10 @@
       "Market Regime: рынок 24ч -5.0%, BTC доминация 54%",
       "Fear & Greed: F&G 19 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "win",
+    "exit_price": 0.00415466,
+    "exit_time": 1798790399.999,
+    "pnl_pct": 22.817192857987468
   },
   {
     "time": 1798772649.7739253,
@@ -184114,6 +184114,29 @@
       "Derivatives (Funding/OI): funding avg +0.005% [Bit+0.005] (норма)",
       "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈0.718248",
       "Market Regime: рынок 24ч -5.0%, BTC доминация 54%",
+      "Fear & Greed: F&G 19 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "win",
+    "exit_price": 0.74047314,
+    "exit_time": 1798793999.999,
+    "pnl_pct": 1.6435332875772048
+  },
+  {
+    "time": 1798803538.1153543,
+    "symbol": "DOT-USDT",
+    "binance_symbol": "DOTUSDT",
+    "base": "DOT",
+    "confidence": 71.0,
+    "entry": 0.5405,
+    "stop": 0.51077506,
+    "take": 0.55027693,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 64 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Derivatives (Funding/OI): funding avg +0.003% [Bit-0.004/HL+0.010] (норма)",
+      "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈0.517284",
+      "Hyperliquid Whales: киты в лонге: 2 поз. $0.3M vs шорт $0.0M",
+      "Market Regime: рынок 24ч -6.0%, BTC доминация 55%",
       "Fear & Greed: F&G 19 (Extreme Fear) — выход из страха возможен"
     ],
     "status": "open",
