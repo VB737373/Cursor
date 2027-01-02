@@ -183502,10 +183502,10 @@
       "Fear & Greed: F&G 10 (Extreme Fear) — выход из страха возможен",
       "CoinGecko (FDV/MCap): FDV/MCap 1.3x — низкий риск разблокировки (cap $0.0B)"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "timeout",
+    "exit_price": 179.49,
+    "exit_time": 1798874971.1909688,
+    "pnl_pct": -2.403349464411934
   },
   {
     "time": 1798606570.9558163,
@@ -183832,10 +183832,10 @@
       "Hyperliquid Market Makers: ММ набирают лонг (инвентарь): 1 поз. $1.0M vs шорт $0.0M; 🏛 Wintermute: лонг $1.0M",
       "DefiLlama: TVL Tron +0.3% за 7д"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "loss",
+    "exit_price": 0.28281301,
+    "exit_time": 1798869599.999,
+    "pnl_pct": -1.6302573913043485
   },
   {
     "time": 1798705156.363196,
@@ -184183,6 +184183,27 @@
       "Derivatives (Funding/OI): funding avg -0.059% [Bit-0.059] (шорты платят лонгам)",
       "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈0.42097",
       "Market Regime: рынок 24ч -6.3%, BTC доминация 54%",
+      "Fear & Greed: F&G 12 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1798875027.5301065,
+    "symbol": "ARTXUSDT",
+    "binance_symbol": "ARTXUSDT",
+    "base": "ARTX",
+    "confidence": 72.6,
+    "entry": 0.12652,
+    "stop": 0.11142061,
+    "take": 0.13658626,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 66 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈0.0996014",
+      "Market Regime: рынок 24ч -8.0%, BTC доминация 55%",
       "Fear & Greed: F&G 12 (Extreme Fear) — выход из страха возможен"
     ],
     "status": "open",
