@@ -183459,10 +183459,10 @@
       "Fear & Greed: F&G 12 (Extreme Fear) — выход из страха возможен",
       "CoinGecko (FDV/MCap): FDV/MCap 1.3x — низкий риск разблокировки (cap $0.0B)"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "timeout",
+    "exit_price": 179.49,
+    "exit_time": 1798851174.8632092,
+    "pnl_pct": -2.190616315187173
   },
   {
     "time": 1798606569.6301224,
@@ -183807,10 +183807,10 @@
       "Market Regime: рынок 24ч +2.2%, BTC доминация 55%",
       "Fear & Greed: F&G 19 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "loss",
+    "exit_price": 0.51051983,
+    "exit_time": 1798844399.999,
+    "pnl_pct": -7.363485755761209
   },
   {
     "time": 1798679626.5335343,
@@ -183881,10 +183881,10 @@
       "Hyperliquid Market Makers: ММ набирают лонг (инвентарь): 1 поз. $0.2M vs шорт $0.0M",
       "DefiLlama: TVL Avalanche +2.1% за 7д"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "loss",
+    "exit_price": 5.4464116,
+    "exit_time": 1798844399.999,
+    "pnl_pct": -4.465679705314846
   },
   {
     "time": 1798705157.652057,
@@ -183905,10 +183905,10 @@
       "Fear & Greed: F&G 19 (Extreme Fear) — выход из страха возможен",
       "Hyperliquid Market Makers: ММ набирают лонг (инвентарь): 2 поз. $0.2M vs шорт $0.1M"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "loss",
+    "exit_price": 7.30405789,
+    "exit_time": 1798840799.999,
+    "pnl_pct": -5.246703119932539
   },
   {
     "time": 1798705158.1898026,
@@ -183970,10 +183970,10 @@
       "Market Regime: рынок 24ч +2.0%, BTC доминация 55%",
       "Fear & Greed: F&G 19 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "loss",
+    "exit_price": 0.51051983,
+    "exit_time": 1798844399.999,
+    "pnl_pct": -6.257835108336388
   },
   {
     "time": 1798735113.9887927,
@@ -184139,10 +184139,10 @@
       "Market Regime: рынок 24ч -6.0%, BTC доминация 55%",
       "Fear & Greed: F&G 19 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "loss",
+    "exit_price": 0.51077506,
+    "exit_time": 1798844399.999,
+    "pnl_pct": -5.499526364477342
   },
   {
     "time": 1798831644.1873143,
@@ -184162,6 +184162,28 @@
       "Market Regime: рынок 24ч -2.4%, BTC доминация 54%",
       "Fear & Greed: F&G 19 (Extreme Fear) — выход из страха возможен",
       "Hyperliquid Market Makers: ММ набирают лонг (инвентарь): 6 поз. $28.0M vs шорт $1.5M"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1798851215.847116,
+    "symbol": "MAGMAUSDT",
+    "binance_symbol": "MAGMAUSDT",
+    "base": "MAGMA",
+    "confidence": 71.0,
+    "entry": 3.50688,
+    "stop": 2.24668019,
+    "take": 4.34701321,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 54 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Derivatives (Funding/OI): funding avg -0.059% [Bit-0.059] (шорты платят лонгам)",
+      "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈0.42097",
+      "Market Regime: рынок 24ч -6.3%, BTC доминация 54%",
+      "Fear & Greed: F&G 12 (Extreme Fear) — выход из страха возможен"
     ],
     "status": "open",
     "exit_price": null,
