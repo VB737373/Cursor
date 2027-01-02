@@ -183567,10 +183567,10 @@
       "Market Regime: рынок 24ч -3.5%, BTC доминация 55%",
       "Fear & Greed: F&G 10 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "timeout",
+    "exit_price": 1.00018,
+    "exit_time": 1798901133.9093933,
+    "pnl_pct": -0.001999600079974903
   },
   {
     "time": 1798634015.4110816,
@@ -183588,10 +183588,10 @@
       "Market Regime: рынок 24ч -3.5%, BTC доминация 55%",
       "Fear & Greed: F&G 10 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "timeout",
+    "exit_price": 0.7079,
+    "exit_time": 1798901133.9093933,
+    "pnl_pct": -4.86493750839941
   },
   {
     "time": 1798634015.9431,
@@ -183652,10 +183652,10 @@
       "Market Regime: рынок 24ч -3.5%, BTC доминация 55%",
       "Fear & Greed: F&G 10 (Extreme Fear) — выход из страха возможен"
     ],
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl_pct": null
+    "status": "timeout",
+    "exit_price": 0.02233,
+    "exit_time": 1798901133.9093933,
+    "pnl_pct": -20.89975203684025
   },
   {
     "time": 1798674666.8735883,
@@ -184204,6 +184204,70 @@
       "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
       "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈0.0996014",
       "Market Regime: рынок 24ч -8.0%, BTC доминация 55%",
+      "Fear & Greed: F&G 12 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "win",
+    "exit_price": 0.13658626,
+    "exit_time": 1798880399.999,
+    "pnl_pct": 7.9562598798608875
+  },
+  {
+    "time": 1798901205.25899,
+    "symbol": "USD1_USDT",
+    "binance_symbol": "USD1USDT",
+    "base": "USD1",
+    "confidence": 73.2,
+    "entry": 1.0002,
+    "stop": 0.99678066,
+    "take": 1.00046822,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 51 (импульс), MACD>0",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Volume Profile (POC): цена выше POC (поддержка снизу); POC≈1.0001",
+      "Market Regime: рынок 24ч -7.2%, BTC доминация 54%",
+      "Fear & Greed: F&G 12 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1798901205.8309128,
+    "symbol": "MAGMAUSDT",
+    "binance_symbol": "MAGMAUSDT",
+    "base": "MAGMA",
+    "confidence": 71.7,
+    "entry": 3.59362,
+    "stop": 2.68382364,
+    "take": 4.20015091,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 57 (импульс), MACD>0, рост объёма",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Derivatives (Funding/OI): funding avg -0.053% [Bit-0.053] (шорты платят лонгам)",
+      "Volume Profile (POC): цена выше Value Area (сильная зона); POC≈0.42097",
+      "Market Regime: рынок 24ч -7.2%, BTC доминация 54%",
+      "Fear & Greed: F&G 12 (Extreme Fear) — выход из страха возможен"
+    ],
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl_pct": null
+  },
+  {
+    "time": 1798901206.3730552,
+    "symbol": "ARTXUSDT",
+    "binance_symbol": "ARTXUSDT",
+    "base": "ARTX",
+    "confidence": 69.2,
+    "entry": 0.12264,
+    "stop": 0.10268952,
+    "take": 0.13594032,
+    "reasons": [
+      "Technical Analysis: EMA9>EMA21 (бычий кросс), цена выше EMA50 (аптренд), RSI 53 (импульс)",
+      "Multi-Timeframe: 4h-тренд вверх (цена выше EMA50)",
+      "Volume Profile (POC): цена выше POC (поддержка снизу); POC≈0.0996014",
+      "Market Regime: рынок 24ч -7.2%, BTC доминация 54%",
       "Fear & Greed: F&G 12 (Extreme Fear) — выход из страха возможен"
     ],
     "status": "open",
